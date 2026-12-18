@@ -1,5 +1,39 @@
+# VCS · 비밀
+.git
+.gitignore
+.github
+.env
+.env.*
+**/.env
+
+# 의존성 · 캐시 · 빌드 산출물
 node_modules
+**/node_modules
 **/__pycache__
+**/*.pyc
 **/.pytest_cache
+**/.ruff_cache
+**/.coverage
 backend/.venv
 backend/src/static
+client/dist
+
+# 테스트
+backend/spec
+backend/pytest.ini
+**/*.test.*
+**/*.spec.*
+**/__tests__
+
+# 문서
+**/*.md
+**/*.pdf
+LICENSE
+
+# 이미지 빌드와 무관한 파일 (매니페스트 · 바이너리 · compose)
+*.yaml
+*.yml
+!client/**/*.yaml
+*.exe
+scripts
+Dockerfile*

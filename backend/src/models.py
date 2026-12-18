@@ -168,3 +168,4 @@ class Briefing(BaseModel):
 
 class GreetingResponse(BaseModel):
     greeting: str
+# Q1-2(b) cache test 20203109
